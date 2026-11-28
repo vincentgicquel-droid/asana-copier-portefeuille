@@ -1,0 +1,10 @@
+# Configuration locale (token) : jamais committée
+config.env
+.env
+
+# Rapports de run
+runs/
+
+# Python
+__pycache__/
+*.pyc
